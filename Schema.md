@@ -43,6 +43,7 @@
 | updated at        | datetime    | not null                  |
 
 **Materials**
+
 | `column name`     | `data type` | `details`                 |
 |-------------------|-------------|---------------------------|
 | id                | integer     | not null, primary key     |
