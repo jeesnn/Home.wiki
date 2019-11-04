@@ -41,8 +41,8 @@
 | price             | integer     | not null                  |
 | created at        | datetime    | not null                  |
 | updated at        | datetime    | not null                  |
-**Materials**
 
+**Materials**
 | `column name`     | `data type` | `details`                 |
 |-------------------|-------------|---------------------------|
 | id                | integer     | not null, primary key     |
