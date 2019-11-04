@@ -35,7 +35,7 @@
 |-------------------|-------------|---------------------------|
 | id                | integer     | not null, primary key     |
 | gender            | string      | not null                  |
-| style             | string      | not null                  |
+| accessory         | string      | not null                  |
 | hue               | string      | not null                  |
 | size              | integer     | not null                  |
 | price             | integer     | not null                  |
@@ -44,15 +44,15 @@
 
 **Materials**
 
-| `column name`     | `data type` | `details`                 |
-|-------------------|-------------|---------------------------|
-| id                | integer     | not null, primary key     |
-| material_name     | string      | not null                  |
-| material_grade    | integer     | not null                  |
-| texture           | string      | not null                  |
-| sustainability    | integer     | not null                  |
-| created at        | datetime    | not null                  |
-| updated at        | datetime    | not null                  |
+| `column name`              | `data type` | `details`                 |
+|----------------------------|-------------|---------------------------|
+| id                         | integer     | not null, primary key     |
+| material_name              | string      | not null                  |
+| material_grade             | integer     | not null                  |
+| texture                    | string      | not null                  |
+| sustainability_impact_score| integer     | not null                  |
+| created at                 | datetime    | not null                  |
+| updated at                 | datetime    | not null                  |
 
 **Carts**
 
