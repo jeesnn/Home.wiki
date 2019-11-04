@@ -22,6 +22,9 @@
 * DELETE /api/accessories/:id - removes accessory
 ### materials
 * GET /api/materials - returns materials (filtered by data/params)
-
+* GET /api/materials/:id - returns a material type
 ### items
+* GET /api/items/:returns items by gender (filtered by shoeId)
 ### cart_items
+* POST /api/cart_items/:user_id/items - adds an item to cart
+* DELETE /api/cart_items/:user_id/items - removes an item from cart
