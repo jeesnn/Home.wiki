@@ -5,16 +5,16 @@
         id: 1,
         username: "abirds123",
         email: "abirds123@gmail.com",
-        first_name: "Al",
-         last_name: "Bird"    
+        firstName: "Al",
+         lastName: "Bird"    
       },
     
       12: {
         id: 12,
         username: "blue_bird",
         email: "bluebird@gmail.com",
-        first_name: "Blue",
-         last_name: "Bird" 
+        firstName: "Blue",
+         lastName: "Bird" 
       }
     },
     shoes: {
@@ -52,46 +52,46 @@
     materials: {
       6: {
         id: 6,
-        material_name: "wool",
-        material_grade: 0,
+        materialName: "wool",
+        materialGrade: 0,
         texture: "Fine",
-        sustainability_impact_score: 82   
+        sustainabilityImpactScore: 82   
       },
     
       7: {
         id: 7,
-        material_name: "tree fiber",
-        material_grade: 00,
+        materialName: "tree fiber",
+        materialGrade: 00,
         texture: " Very Fine",
-        sustainability_impact_score: 160   
+        sustainabilityImpactScore: 160   
       }
     },
     
     carts: {
       8: {
         id: 8,
-        user_id: 35,
+        userId: 35,
         status: "pending",
       },
     
       9: {
         id: 9,
-        user_id: 24,
+        userId: 24,
         status: "purchased 
       }
     },
-    cart_items: {
+    cartItems: {
       10: {
         id: 10,
-        cart_id: 2,
-        item_id: 5,
+        cartId: 2,
+        itemId: 5,
         quantity: 1  
       },
     
       11: {
         id: 11,
-        cart_id: 15,
-        item_id: 9,
+        cartId: 15,
+        itemId: 9,
         quantity: 4
       }
     },
