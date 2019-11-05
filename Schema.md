@@ -1,4 +1,4 @@
-**Users**
+# **users**
 
 | `column name`     | `data type` | `details`                 |
 |-------------------|-------------|---------------------------|
@@ -16,7 +16,7 @@
 * index on email, unique: true
 * index on session_token, unique: true
 
-**Shoes**
+# **shoes**
 
 | `column name`     | `data type` | `details`                 |
 |-------------------|-------------|---------------------------|
@@ -29,7 +29,7 @@
 | created at        | datetime    | not null                  |
 | updated at        | datetime    | not null                  |
 
-**Accessories**
+# **accessories**
 
 | `column name`     | `data type` | `details`                 |
 |-------------------|-------------|---------------------------|
@@ -42,7 +42,7 @@
 | created at        | datetime    | not null                  |
 | updated at        | datetime    | not null                  |
 
-**Materials**
+# **materials**
 
 | `column name`              | `data type` | `details`                 |
 |----------------------------|-------------|---------------------------|
@@ -54,7 +54,7 @@
 | created at                 | datetime    | not null                  |
 | updated at                 | datetime    | not null                  |
 
-**Carts**
+# **carts**
 
 | `column name`     | `data type` | `details`                 |
 |-------------------|-------------|---------------------------|
@@ -66,7 +66,7 @@
 
 * index on user_id, unique: true
 
-**Cart_Items**
+# **cart_items**
 
 | `column name`     | `data type` | `details`                 |
 |-------------------|-------------|---------------------------|
